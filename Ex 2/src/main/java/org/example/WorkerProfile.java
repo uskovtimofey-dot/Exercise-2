@@ -39,5 +39,5 @@ public class WorkerProfile {
 
     public void setSalary(int salary) {
         this.salary = salary;
-    }
+    } //проверка
 }
